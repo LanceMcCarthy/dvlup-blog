@@ -13,7 +13,7 @@ aliases:
 
 That single thought began my trip through some great modern developer tools and tech to build a full solution for the problem. In this post, I'll walk you through everything and you can explore the code and parts list here [https://github.com/LanceMcCarthy/Flusher](https://github.com/LanceMcCarthy/Flusher).
 
-![](20200203_170126.jpg)
+![](20200203_170126-rotated.jpg)
 
 3D Printed case for Raspberry Pi running Windows IoT and Flusher client application. The gray and white item in the background is the toilet valve.
 
@@ -87,7 +87,7 @@ Here's a high level rundown on the construction:
 
 The mechanical part is just a simple replacement toilet value ([Danco link](https://www.danco.com/product/hydrostop-toilet-tank-flapper-alternative-toilet-repair-kit-flt231t/)) that has a convenient cable that the servo can pull:
 
-![](20200202_190833.jpg)
+![](20200202_190833-scaled.jpg)
 
 Digging into each part of the code would make this post too long. You can drill right down to the code [here on GitHub](https://github.com/LanceMcCarthy/Flusher/tree/master/src/Flusher.Uwp). Let me instead explain with some highlights. When the project starts up, it initializes and starts up several services:
 

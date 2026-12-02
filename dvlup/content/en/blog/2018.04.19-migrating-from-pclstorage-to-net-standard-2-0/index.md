@@ -3,7 +3,7 @@ title: 'Migrating from PCLStorage to .NET Standard 2.0'
 date: 2018-04-19
 draft: false
 tags: ['.NET Standard 2.0', 'c#', 'cross platform', 'file IO', 'tutorial', 'windows10', 'Xamarin', 'xamarin forms']
-thumbnail: 'banner.png'
+thumbnail: '2018-04-19_1134.png'
 aliases:
   - /migrating-from-pclstorage-to-net-standard-2-0/
   - /2018/04/19/migrating-from-pclstorage-to-net-standard-2-0/

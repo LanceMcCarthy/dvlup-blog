@@ -34,25 +34,25 @@ First, let's get the event args out of the way because we'll need this defined b
 
 ###### [(view code) Portable/Effects/DateRangeChangedEventArgs.cs](https://github.com/LanceMcCarthy/CustomXamarinDemos/blob/master/RangeSelectionTest/RangeSelectionTest/Portable/Effects/DateRangeChangedEventArgs.cs)
 
-![](https://www.screencast.com/t/7c8hPrj70xSj)
+![](date-range-changed-event.png)
 
 Now we can move on to the Effect definition that lives in the class library project.  The class defines the rest of items I listed above, I've called out how the event is invoked, thus subscribers to the vent will have their event handlers executed.
 
 ###### [(view code) Portable/Effects/RangeSelectionEffect.Forms.cs](https://github.com/LanceMcCarthy/CustomXamarinDemos/blob/master/RangeSelectionTest/RangeSelectionTest/Portable/Effects/RangeSelectionEffect.Forms.cs)
 
-![](https://www.screencast.com/t/xhuQXFsc)
+![](range-selection-effect-forms.png)
 
 With this set up , we can add the Effect to the Xamarin.Forms XAML RadCalendar instance:
 
 ###### [(view code) Portable/MainPage.xaml](https://github.com/LanceMcCarthy/CustomXamarinDemos/blob/master/RangeSelectionTest/RangeSelectionTest/Portable/MainPage.xaml)
 
-![](https://www.screencast.com/t/j4X59MXHU4)
+![](main-page-xaml.png)
 
 Code behind, this is just to set the start and end dates to test the Effect:
 
 ###### [(view code) Portable/MainPage.xaml.cs](https://github.com/LanceMcCarthy/CustomXamarinDemos/blob/master/RangeSelectionTest/RangeSelectionTest/Portable/MainPage.xaml.cs)
 
-![](https://www.screencast.com/t/JOIQB1zL1X)
+![](main-page-code-behind.png)
 
 But we can't run it just yet. It's time to implement the native Effect classes., it's where the magic happens. I'll go through each platform separately instead of hitting you over the head with it all at once.
 
@@ -65,7 +65,7 @@ The next thing to consider is how to actually set the date range. This is done u
 
 ###### [(view code) UWP/Effects/RangeSelectionEffect.Uwp.cs](https://github.com/LanceMcCarthy/CustomXamarinDemos/blob/master/RangeSelectionTest/RangeSelectionTest/UWP/Effects/RangeSelectionEffect.Uwp.cs)
 
-![](https://www.screencast.com/t/I1mZK1rZR)
+![](range-selection-effect-uwp.png)
 
 iOS
 ---
@@ -76,7 +76,7 @@ _Notice we need to use the native control's selection property and convert from 
 
 ###### [(view code) iOS/Effects/RangeSelectionEffect.iOS.cs](https://github.com/LanceMcCarthy/CustomXamarinDemos/blob/master/RangeSelectionTest/RangeSelectionTest/iOS/Effects/RangeSelectionEffect.iOS.cs)
 
-![](https://www.screencast.com/t/EjJIziZN)
+![](range-selection-effect-ios.png)
 
 Android
 -------
@@ -87,7 +87,7 @@ _Notice we need to use the native control's selection property and convert from 
 
 ###### [(view code) Android/Effects/RangeSelectionEffect.Android.cs](https://github.com/LanceMcCarthy/CustomXamarinDemos/blob/master/RangeSelectionTest/RangeSelectionTest/Android/Effects/RangeSelectionEffect.Android.cs)
 
-![](https://www.screencast.com/t/otAdAcYf3eUq)
+![](range-selection-effect-android.png)
 
 And that's it! All three platform's Calendar control now will show range selection.
 
