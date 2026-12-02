@@ -11,7 +11,7 @@ aliases:
   - /about/
 ---
 
-![headshot](../../lance_mccarthy-transparent-925-300x300.png)
+![headshot](/lance_mccarthy-transparent-925-300x300.png)
 
 - Socials
   - [LinkedIn](http://www.linkedin.com/in/dvlup)
