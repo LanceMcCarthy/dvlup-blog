@@ -13,7 +13,7 @@ Are you building a Windows Phone 8 app but don't have a device to test your app 
 
 This post is about the third option, I can line you up with a loaner device from Nokia. Take the following steps (if you are already a DVLUP member, skip to step 2) and let's get your app to market!
 
-Step 1- We need to sign you up for [DVLUP.com](/level-up-with-dvlup/) (a free, developer rewards program for Windows Phone devs).  Send me an email with the following information and I will give you a special invite code to join.
+Step 1- We need to sign you up for [DVLUP.com](/en/blog/2012.11.06-level-up-with-dvlup/) (a free, developer rewards program for Windows Phone devs).  Send me an email with the following information and I will give you a special invite code to join.
 
 *   First / Last name
 *   Your Windows Phone Publisher Name (if you have one)

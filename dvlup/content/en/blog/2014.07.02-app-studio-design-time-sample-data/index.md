@@ -29,9 +29,9 @@ You can find the source code's download link on the same page you downloaded the
 
 Now let's open the project in **Blend for Visual Studio** (_Pro Tip: right-click on AppStudio.WindowsPhone/Views/MainPage.xaml and select "Open in Blend_") so that we can generate sample data for MainViewModel.
 
-*   0 - Prerequisite: See [my blog post here](/creating-design-time-sample-data/ "Creating Design-Time Sample Data") and review **Step 3**
+*   0 - Prerequisite: See [my blog post here](/en/blog/2014.03.19-creating-design-time-sample-data/ "Creating Design-Time Sample Data") and review **Step 3**
 *   1 - Open **MainPage.xaml** located inside **AppStudio.WindowsPhone/Views** in Blend. ****Note**: Click "**Cancel**" when Blend asks if you want to set a Resource Dictionary for design-time.** (FYI - these steps are the same for AppStudio.Windows project, which you can do after completing this Windows Phone tutorial).
-*   2 - Now create sample data for **MainViewModel** ([Step 3 in my tutorial](/creating-design-time-sample-data/ "Creating Design-Time Sample Data") will show you how to do this) and "**Save All**" when it's done.
+*   2 - Now create sample data for **MainViewModel** ([Step 3 in my tutorial](/en/blog/2014.03.19-creating-design-time-sample-data/ "Creating Design-Time Sample Data") will show you how to do this) and "**Save All**" when it's done.
 *   3 - While the **Data** tab still open, click the "**Set design-time DataContext**" link at the bottom, make sure "**MainViewModelSampleData.xaml**" is highlighted and then click **OK**. See the screenshot below. ( _Alternatively_, you can simply add this line to the top of your MainPage.xaml with the xmlns declarations: **d:DataContext="{d:DesignData /SampleData/MainViewModelSampleData.xaml}"** )
 
 {{< figure src="blog2.png" caption="Set Design-Time DataContext" >}}

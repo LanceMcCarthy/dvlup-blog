@@ -77,4 +77,4 @@ jobs:
 
 You can use that same YAML for your repo, just make some customizations in that last step. for example, you dont need to check for 'akeyless' etc. For more information and examples, visit [](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/automating-dependabot-with-github-actions).
 
-If you have any questions or need help, don't hesitate to reach out to me [dvlup.com/about/](https://dvlup.com/page/about/) (or [bsky - @lance.boston](https://bsky.app/profile/lance.boston) | [x - @l_anceM](https://x.com/l_anceM) )
+If you have any questions or need help, don't hesitate to reach out to me [dvlup.com/about/](/en/page/about/) (or [bsky - @lance.boston](https://bsky.app/profile/lance.boston) | [x - @l_anceM](https://x.com/l_anceM) )

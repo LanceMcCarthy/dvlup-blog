@@ -216,7 +216,7 @@ var frontPropertiesList = mediaCaptureManager.VideoDeviceController.GetAvailable
 if(frontPropertiesList.Count >= 1) { foreach(var mediaEncodingProperties in frontPropertiesList) { AvailableFrontResolutions.Add(await CreateUserResolutionPropertyAsync((VideoEncodingProperties)mediaEncodingProperties)); } } }
 ```
 
-I store the user's selected preference and use it when setting up the camera. If you're doing this and get stuck, shoot me an [email](/about/ "About") and I'll share my approach with you.
+I store the user's selected preference and use it when setting up the camera. If you're doing this and get stuck, shoot me an [email](/en/page/about/ "About") and I'll share my approach with you.
 
 ### **Gotchas**
 

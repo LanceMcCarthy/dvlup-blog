@@ -20,7 +20,7 @@ Let me provide a little guidance on the categories:
 
 #1 Windows Phone app from scratch
 
-Your app should take advantage of the great APIs Windows Phone exposes. I will provide you with the [tools and resources](/resources-resources-resources/) to get the job done. See further down where I explain a bit deeper about what the app should provide.
+Your app should take advantage of the great APIs Windows Phone exposes. I will provide you with the [tools and resources](/en/blog/2012.11.05-resources-resources-resources/) to get the job done. See further down where I explain a bit deeper about what the app should provide.
 
 #2 Porting your app from another OS
 

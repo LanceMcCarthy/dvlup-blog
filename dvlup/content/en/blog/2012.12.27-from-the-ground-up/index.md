@@ -14,7 +14,7 @@ This post is to get you started on Windows Phone Development "from the ground up
 Ok, let's begin.
 ----------------
 
-The first thing you should know is that is does not cost a penny to develop for Windows Phone! The SDK and the tools are free. The only time you will need to pay is when you sign up for your Microsoft DevCenter account. The DevCenter is your portal to the Windows Phone Store. It is where you will submit, update and track your apps. I can help mitigate those costs for you. If you are an Android or iOS Developer and are porting an app, or a true "from the ground up" developer,  I will pay for your first year's DevCenter fee. [Contact me](/about/) for details.
+The first thing you should know is that is does not cost a penny to develop for Windows Phone! The SDK and the tools are free. The only time you will need to pay is when you sign up for your Microsoft DevCenter account. The DevCenter is your portal to the Windows Phone Store. It is where you will submit, update and track your apps. I can help mitigate those costs for you. If you are an Android or iOS Developer and are porting an app, or a true "from the ground up" developer,  I will pay for your first year's DevCenter fee. [Contact me](/en/page/about/) for details.
 
 Now, we need to go over some minimum requirements that you'll need to meet in order to use the different versions of the SDK.
 
@@ -95,7 +95,7 @@ _Windows Phone SDK 7.1 must be installed on your computer before you can install
 Step 3: Fire it up!
 -------------------
 
-Congratulations! Now that you have the environment and tools installed, you are ready to roll. You may be asking yourself, "What do I do now?". That's a good question. To answer it, I will have you  write your very first Windows Phone app. My instructions from now on will be using the Windows Phone 8 SDK, most of the steps are the same. If you are using the WP7 SDK and something doesn't make sense to you, [contact me](/about/) and I'll give you a custom lesson.
+Congratulations! Now that you have the environment and tools installed, you are ready to roll. You may be asking yourself, "What do I do now?". That's a good question. To answer it, I will have you  write your very first Windows Phone app. My instructions from now on will be using the Windows Phone 8 SDK, most of the steps are the same. If you are using the WP7 SDK and something doesn't make sense to you, [contact me](/en/page/about/) and I'll give you a custom lesson.
 
 *   Open Visual Studio Express (If you already have Visual Studio installed on your machine, use it instead of the Express version)
 *   Go to File > New > Project

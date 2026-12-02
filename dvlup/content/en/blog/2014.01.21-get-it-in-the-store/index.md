@@ -9,7 +9,7 @@ aliases:
   - /2014/01/21/get-it-in-the-store/
 ---
 
-#### UPDATE: This event is sold-out! If you were not able to register in time and need help getting your app published, [send me an email](/about/ "About") and I'll help you directly.
+#### UPDATE: This event is sold-out! If you were not able to register in time and need help getting your app published, [send me an email](/en/page/about/ "About") and I'll help you directly.
 
 WPDev Day
 ---------

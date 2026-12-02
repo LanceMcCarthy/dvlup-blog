@@ -9,7 +9,7 @@ aliases:
   - /2012/11/14/to-3-or-not-to-3-that-is-the-question/
 ---
 
-Huh? Unless you were one of the developers I just gave codes to join the [new Nokia program DVLUP](/level-up-with-dvlup/), the title of this post makes no sense. So, what am I talking about?
+Huh? Unless you were one of the developers I just gave codes to join the [new Nokia program DVLUP](/en/blog/2012.11.06-level-up-with-dvlup/), the title of this post makes no sense. So, what am I talking about?
 
 **If you build and publish 3 Windows Phone apps for me, I will give you a Nokia Lumia 800.**
 
