@@ -113,8 +113,9 @@ Although much of the code I’ve written has been merged into official demos at 
 As a hackathon veteran, I've hosted and judged dozens of hackathons; from MIT and Harvard, to many brand-sponsored events. I have also participated in many hackathons as a contestant, never lost an event. Usually 1st or 2nd place, couple 3rd place. Here are some of my favorite wins:
 
 - [iSmack](https://blogs.windows.com/devices/2013/07/05/ismack-wins-build-hackathon-for-best-windows-phone-app/) at Microsoft Build 2013 Conference (my favorite!)
-  - https://www.youtube.com/watch?v=QM60WPV3uww
   - {{< youtube QM60WPV3uww >}}
+  - {{< youtube EAebYwRs4Es >}}
+  - If widget doesn't load, [winner's interview video](https://www.youtube.com/watch?v=QM60WPV3uww) and [Laura's 30-second interview](https://www.youtube.com/watch?v=EAebYwRs4Es)
 - [Readicle](http://web.archive.org/web/20211020094143/https://developer.att.com/blog/at-amp-t-mobile-app-hackathon-boston-recap) at AT&T Hackathon. I won 2nd place overall and 1st place for Windows Phone. (Apple ended up monetizing this idea)
 - [Latte Locator](http://web.archive.org/web/20220117074724/https://developer.att.com/blog/category/hackathon/at-amp-t-mobile-app-hackathon-boston) at AT&T MIT Hackathon – published [in the Microsoft Store here](http://www.windowsphone.com/en-us/store/app/latte-locator/184a19d5-af23-488d-bce3-6dc0a9b3f17e) and see the winners blog here.
 - [Video Diary]() at Microsoft Hackathon in 2011 – published in the Microsoft Store here (nearly 1 million users). Thanks to Bob Familiar for saving photos in a Flickr photo album for this event! Here are some shots I am in:
