@@ -17,10 +17,10 @@
         {{ $dict = merge $dict (dict "author" $page.Params.author) }}
     {{- end -}}
     {{- if (eq . "summary") -}}
-        {{ $dict = merge $dict (dict "contents" $page.Summary) }}
+        {{ $dict = merge $dict (dict "contents" ($page.Summary | plainify | htmlUnescape)) }}
     {{- end -}}
     {{- if (eq . "contents") -}}
-        {{ $dict = merge $dict (dict "contents" $page.Content) }}
+        {{ $dict = merge $dict (dict "contents" ($page.Content | plainify | htmlUnescape)) }}
     {{- end -}}
     {{- if (eq . "link") -}}
         {{ $dict = merge $dict (dict "permalink" $page.Permalink) }}
@@ -29,7 +29,7 @@
     {{- end -}}
     {{- $.Scratch.Add "index" $dict -}}
 {{- else -}}
-    {{- $.Scratch.Add "index" (dict "title" .Title "tags" .Params.tags "date" .Params.Lastmod "categories" .Params.categories "contents" .Summary "permalink" .Permalink) -}}
+    {{- $.Scratch.Add "index" (dict "title" .Title "tags" .Params.tags "date" .Params.Lastmod "categories" .Params.categories "contents" (.Summary | plainify | htmlUnescape) "permalink" .Permalink) -}}
 {{- end -}}
 
 {{- end -}}

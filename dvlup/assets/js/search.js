@@ -141,11 +141,10 @@ function loadSearch() {
 //
 function executeSearch(term) {
   let results = fuse.search(term); // the actual query being run using fuse.js
-  let searchitems = ''; // our results bucket
+  list.replaceChildren();
 
   if (results.length === 0) { // no results based on what was typed into the input box
     resultsAvailable = false;
-    searchitems = '';
     if (term !== "") {
       noResults.classList.remove('hidden')
     } else {
@@ -157,17 +156,45 @@ function executeSearch(term) {
       searchResultsHeading.classList.remove('hidden');
     }
 
-    for (let item in results.slice(0, 5)) { // only show first 5 results
-      const title = '<div class="text-2xl mb-2 font-bold">' + results[item].item.title + '</div>';
-      const date = results[item].item.date ? '<div><em class="px-4">' + new Date(results[item].item.date).toUTCString().substring(0, 16) + '</em></div>' : '';
-      const contents = '<div class="prose px-4">' + results[item].item.contents + '</div>';
+    for (const result of results.slice(0, 5)) { // only show first 5 results
+      const item = result.item;
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      link.className = 'block mb-2 px-4 py-2 rounded pb-2 border-b border-gray-200 dark:border-gray-600 focus:bg-gray-100 dark:focus:bg-gray-700 focus:outline-hidden';
+      link.tabIndex = 0;
+      try {
+        const url = new URL(item.permalink, window.location.href);
+        if (typeof item.permalink === 'string' && item.permalink && url.origin === window.location.origin && (url.protocol === 'http:' || url.protocol === 'https:')) {
+          link.href = url.href;
+        }
+      } catch (error) {
+        // Leave invalid links without a destination.
+      }
 
-      searchitems = searchitems + '<li><a class="block mb-2 px-4 py-2 rounded pb-2 border-b border-gray-200 dark:border-gray-600 focus:bg-gray-100 dark:focus:bg-gray-700 focus:outline-hidden" href="' + results[item].item.permalink + '" tabindex="0">' + title + '</a>' + date + contents + '</li>';
+      const title = document.createElement('div');
+      title.className = 'text-2xl mb-2 font-bold';
+      title.textContent = item.title;
+      link.appendChild(title);
+      row.appendChild(link);
+
+      if (item.date) {
+        const date = document.createElement('div');
+        const emphasis = document.createElement('em');
+        emphasis.className = 'px-4';
+        emphasis.textContent = new Date(item.date).toUTCString().substring(0, 16);
+        date.appendChild(emphasis);
+        row.appendChild(date);
+      }
+
+      const contents = document.createElement('div');
+      contents.className = 'prose px-4';
+      contents.textContent = item.contents;
+      row.appendChild(contents);
+      list.appendChild(row);
     }
     resultsAvailable = true;
   }
 
-  list.innerHTML = searchitems;
   if (results.length > 0) {
     first = list.firstChild.firstElementChild; // first result container — used for checking against keyboard up/down location
     last = list.lastChild.firstElementChild; // last result container — used for checking against keyboard up/down location
